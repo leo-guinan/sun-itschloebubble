@@ -1,0 +1,364 @@
+{
+  "id": "sun-itschloebubble",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@itschloebubble Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_a66599fe8ac1",
+    "display_name": "itschloebubble",
+    "user_id": "@itschloebubble",
+    "description": "Community Archive-derived proof-of-search sun for @itschloebubble.",
+    "document_count": 2572,
+    "word_count": 32708,
+    "active_days": 788,
+    "emissions": [
+      "Lyraaaa_",
+      "Diffusion",
+      "Good",
+      "Clip",
+      "Prompt",
+      "Guided"
+    ],
+    "generated_at": "2026-06-27T16:17:34.869946+00:00",
+    "color": "#f59e0b",
+    "mass": 10.395
+  },
+  "planets": [
+    {
+      "id": "planet_9735c87a29bc",
+      "name": "Lyraaaa_",
+      "summary": "Archive cluster around lyraaaa_: 2344 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "lyraaaa_",
+        "somewheresy",
+        "venlafaxinehoe",
+        "think",
+        "love"
+      ],
+      "artifacts": [
+        {
+          "id": "art_83bfb9b3e3fc",
+          "title": "Lyraaaa_ receipt from 2024-03-12",
+          "excerpt": "so it appears Bing has an early cached version of the GPT-4.5 blog announcement https://t.co/LrIXjoHf64",
+          "source_document_id": "1767585465463689264",
+          "timestamp": "2024-03-12T16:16:29+00:00",
+          "url": "https://x.com/itschloebubble/status/1767585465463689264",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lyraaaa_, somewheresy, venlafaxinehoe, think."
+        },
+        {
+          "id": "art_2f04d31e5149",
+          "title": "Lyraaaa_ receipt from 2022-01-11",
+          "excerpt": "the results from finetuning ruDALL-E on a small dataset of my own art https://t.co/bTzWAjsnaH",
+          "source_document_id": "1480750050393264128",
+          "timestamp": "2022-01-11T03:54:57+00:00",
+          "url": "https://x.com/itschloebubble/status/1480750050393264128",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lyraaaa_, somewheresy, venlafaxinehoe, think."
+        },
+        {
+          "id": "art_6fe9c1af5f4c",
+          "title": "Lyraaaa_ receipt from 2022-02-26",
+          "excerpt": "cosmic fairy princess, vol. 1 https://t.co/3bi0ojbNM3",
+          "source_document_id": "1497647660488138755",
+          "timestamp": "2022-02-26T19:00:01+00:00",
+          "url": "https://x.com/itschloebubble/status/1497647660488138755",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lyraaaa_, somewheresy, venlafaxinehoe, think."
+        },
+        {
+          "id": "art_e1d61a21b61e",
+          "title": "Lyraaaa_ receipt from 2024-07-03",
+          "excerpt": "had to really dig deep through discord for this https://t.co/sSU6Qpn5hI https://t.co/x3uxDxVs1u",
+          "source_document_id": "1808508602828853470",
+          "timestamp": "2024-07-03T14:30:26+00:00",
+          "url": "https://x.com/itschloebubble/status/1808508602828853470",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lyraaaa_, somewheresy, venlafaxinehoe, think."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_5a15990a96a4",
+      "proof_score": 1,
+      "mass": 30.792,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_f21f62176511",
+      "name": "Diffusion",
+      "summary": "Archive cluster around diffusion: 114 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "diffusion",
+        "clip",
+        "guided",
+        "prompt",
+        "stable"
+      ],
+      "artifacts": [
+        {
+          "id": "art_ea3d732c9b35",
+          "title": "Diffusion receipt from 2022-02-06",
+          "excerpt": "\"a girl stood in the blossoming sunset valley, pondering the mountains in the distance. peaceful pastel palette, matte painting.\"\n(CLIP guided diffusion) https://t.co/1hTOLDbCXq",
+          "source_document_id": "1490113011742232576",
+          "timestamp": "2022-02-06T00:00:01+00:00",
+          "url": "https://x.com/itschloebubble/status/1490113011742232576",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: diffusion, clip, guided, prompt."
+        },
+        {
+          "id": "art_e648c68958b4",
+          "title": "Diffusion receipt from 2021-12-12",
+          "excerpt": "four of @Au5music's cover artworks, reimagined as \"a surreal monument to the celestial dreamland. a shrine of beautiful lucidity\" using CLIP guided diffusion https://t.co/P7ibyq8HWW",
+          "source_document_id": "1470045983425720323",
+          "timestamp": "2021-12-12T15:00:49+00:00",
+          "url": "https://x.com/itschloebubble/status/1470045983425720323",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: diffusion, clip, guided, prompt."
+        },
+        {
+          "id": "art_0ad119a589fa",
+          "title": "Diffusion receipt from 2022-02-08",
+          "excerpt": "“the portal to sakura paradise, matte painting”\n(CLIP guided diffusion) https://t.co/7mgdRevMcJ",
+          "source_document_id": "1490845378299658240",
+          "timestamp": "2022-02-08T00:30:11+00:00",
+          "url": "https://x.com/itschloebubble/status/1490845378299658240",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: diffusion, clip, guided, prompt."
+        },
+        {
+          "id": "art_d35c31f2576d",
+          "title": "Diffusion receipt from 2022-02-03",
+          "excerpt": "prompt: \"hyperdetailed architectural render of a pastelwave anaglyphic mecha-angel sculpture. i can't believe how detailed this hard-surface modelling architectural render is.\"\n(CLIP guided diffusion) https://t.co/0mpiuIh4r1",
+          "source_document_id": "1489335383787597826",
+          "timestamp": "2022-02-03T20:30:00+00:00",
+          "url": "https://x.com/itschloebubble/status/1489335383787597826",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: diffusion, clip, guided, prompt."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_479105874dcb",
+      "proof_score": 0.824,
+      "mass": 22.601,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_7092eb08ee83",
+      "name": "Good",
+      "summary": "Archive cluster around good: 75 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "good",
+        "know",
+        "really",
+        "see",
+        "don"
+      ],
+      "artifacts": [
+        {
+          "id": "art_f308dd3af541",
+          "title": "Good receipt from 2024-08-16",
+          "excerpt": "every good ml discord is exactly like this https://t.co/NZrHKOZBja",
+          "source_document_id": "1824302052429926512",
+          "timestamp": "2024-08-16T04:27:57+00:00",
+          "url": "https://x.com/itschloebubble/status/1824302052429926512",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, know, really, see."
+        },
+        {
+          "id": "art_2b0d9de17605",
+          "title": "Good receipt from 2023-07-05",
+          "excerpt": "@VinciusMedeiro6 not open-world but this was another DS game with remarkably good performance for its 3D graphics fidelity https://t.co/JPqi3DSXZm",
+          "source_document_id": "1676558227637702657",
+          "timestamp": "2023-07-05T11:46:45+00:00",
+          "url": "https://x.com/itschloebubble/status/1676558227637702657",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, know, really, see."
+        },
+        {
+          "id": "art_45e76751f822",
+          "title": "Good receipt from 2022-09-21",
+          "excerpt": "shoutout @images_ai and @KyrickYoung for having good takes on literally everything though",
+          "source_document_id": "1572507042560241664",
+          "timestamp": "2022-09-21T08:44:29+00:00",
+          "url": "https://x.com/itschloebubble/status/1572507042560241664",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, know, really, see."
+        },
+        {
+          "id": "art_62bb8f9f0e51",
+          "title": "Good receipt from 2023-07-18",
+          "excerpt": "@Ethan_smith_20 in the same vein, the practice of filtering training sets with “aesthetic” classifiers; the downstream resulting models converging on a diluted soup of tasteless lowest-common-denominator ideals of “good” looking imagery",
+          "source_document_id": "1681413430975279104",
+          "timestamp": "2023-07-18T21:19:35+00:00",
+          "url": "https://x.com/itschloebubble/status/1681413430975279104",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, know, really, see."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_3a9400ea7f37",
+      "proof_score": 0.783,
+      "mass": 21.554,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_e92d449b8f94",
+      "name": "Clip",
+      "summary": "Archive cluster around clip: 9 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "clip",
+        "vqgan",
+        "music",
+        "based",
+        "image"
+      ],
+      "artifacts": [
+        {
+          "id": "art_f7160da5e70f",
+          "title": "Clip receipt from 2023-12-01",
+          "excerpt": "“peeling back the layers of reality” — VQGAN+CLIP, July 2021. https://t.co/Yj348Sofcx https://t.co/P0OmHIxV0f",
+          "source_document_id": "1730456244333510866",
+          "timestamp": "2023-12-01T05:18:13+00:00",
+          "url": "https://x.com/itschloebubble/status/1730456244333510866",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: clip, vqgan, music, based."
+        },
+        {
+          "id": "art_d0188ec2b04d",
+          "title": "Clip receipt from 2024-02-09",
+          "excerpt": "Bone has been quietly invaluable in this field since the very dawn of the CLIP Zeitgeist. thank you for your ever enthusiastic work, breathing life into a burgeoning niche that changed my life https://t.co/JMVBo281PN",
+          "source_document_id": "1755891834759659871",
+          "timestamp": "2024-02-09T09:50:10+00:00",
+          "url": "https://x.com/itschloebubble/status/1755891834759659871",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: clip, vqgan, music, based."
+        },
+        {
+          "id": "art_163aa3b68eec",
+          "title": "Clip receipt from 2024-10-29",
+          "excerpt": "@deepfates openai CLIP ViT-B/32 to be honest. based entirely on vibes of course",
+          "source_document_id": "1851122100280705497",
+          "timestamp": "2024-10-29T04:41:15+00:00",
+          "url": "https://x.com/itschloebubble/status/1851122100280705497",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: clip, vqgan, music, based."
+        },
+        {
+          "id": "art_5fa4943438ce",
+          "title": "Clip receipt from 2021-12-15",
+          "excerpt": "RT @AntonWiehe: I created a music video, check it out! :) \nMusicnn \"listens\" to the music, CLIP+VQGAN create images based off that, GPT-Neo…",
+          "source_document_id": "1471185325590339585",
+          "timestamp": "2021-12-15T18:28:09+00:00",
+          "url": "https://x.com/itschloebubble/status/1471185325590339585",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: clip, vqgan, music, based."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_0f8ab306aaa0",
+      "proof_score": 0.58,
+      "mass": 15.169,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_9dd16a4c5c53",
+      "name": "Prompt",
+      "summary": "Archive cluster around prompt: 28 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "prompt",
+        "art",
+        "dall",
+        "stablediffusion",
+        "model"
+      ],
+      "artifacts": [
+        {
+          "id": "art_eb353fe089f8",
+          "title": "Prompt receipt from 2022-10-18",
+          "excerpt": "@proximasan cracking my knuckles as i sit down at my desk. i fire up my art stealing machine, the shell prompt and i gaze longingly at each other and i whisper. its rutkowskin time",
+          "source_document_id": "1582340379491201024",
+          "timestamp": "2022-10-18T11:58:39+00:00",
+          "url": "https://x.com/itschloebubble/status/1582340379491201024",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: prompt, art, dall, stablediffusion."
+        },
+        {
+          "id": "art_64f89f6a71b8",
+          "title": "Prompt receipt from 2023-03-06",
+          "excerpt": "testing @OpenAI's new experimental DALL·E model!\nvery impressed so far.\nprompt: \"a monument to the sacred geometry of sentience. a surreal shrine to beautiful decay\"\n#DALLE2exp https://t.co/vL9TJzv0Kw",
+          "source_document_id": "1632848290416070657",
+          "timestamp": "2023-03-06T20:59:03+00:00",
+          "url": "https://x.com/itschloebubble/status/1632848290416070657",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: prompt, art, dall, stablediffusion."
+        },
+        {
+          "id": "art_67a70fe2026c",
+          "title": "Prompt receipt from 2022-02-05",
+          "excerpt": "remixed as an image prompt (no text prompt) https://t.co/od5csgU8y1 https://t.co/fH7uMrS0KU",
+          "source_document_id": "1490037513066401793",
+          "timestamp": "2022-02-05T19:00:01+00:00",
+          "url": "https://x.com/itschloebubble/status/1490037513066401793",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: prompt, art, dall, stablediffusion."
+        },
+        {
+          "id": "art_8d9989aa96a2",
+          "title": "Prompt receipt from 2022-08-06",
+          "excerpt": "1/ my favourite part of #stablediffusion is its responsiveness to ‘word salad’ styles of prompting, which i think will bring us a resurgence of cool prompt exploration through the volume of ideas people are throwing at it",
+          "source_document_id": "1555898548138303491",
+          "timestamp": "2022-08-06T12:48:15+00:00",
+          "url": "https://x.com/itschloebubble/status/1555898548138303491",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: prompt, art, dall, stablediffusion."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_d3fb9f102b77",
+      "proof_score": 0.687,
+      "mass": 19.361,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_aa2749a37567",
+      "name": "Guided",
+      "summary": "Archive cluster around guided: 2 posts; 2 quote-backed receipts pinned.",
+      "top_terms": [
+        "guided",
+        "dbonneville",
+        "think",
+        "lot",
+        "muddying"
+      ],
+      "artifacts": [
+        {
+          "id": "art_b03d18f0fe92",
+          "title": "Guided receipt from 2022-09-25",
+          "excerpt": "@dbonneville i think there is also a lot of people muddying the definition of text2video (usually unintentionally) by conflating it with what is just batched text-guided image style transfer",
+          "source_document_id": "1573985707898548226",
+          "timestamp": "2022-09-25T10:40:10+00:00",
+          "url": "https://x.com/itschloebubble/status/1573985707898548226",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: guided, dbonneville, think, lot."
+        },
+        {
+          "id": "art_5ef2e255bb92",
+          "title": "Guided receipt from 2024-05-20",
+          "excerpt": "@ryu0000000001 very rewarding to have a sense of steady self-guided progression, which i rarely get to feel in my other endeavours",
+          "source_document_id": "1792419977385181428",
+          "timestamp": "2024-05-20T04:59:58+00:00",
+          "url": "https://x.com/itschloebubble/status/1792419977385181428",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: guided, dbonneville, think, lot."
+        }
+      ],
+      "artifact_count": 2,
+      "receipt_id": "rcpt_551d00b208cf",
+      "proof_score": 0.46,
+      "mass": 11.795,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
